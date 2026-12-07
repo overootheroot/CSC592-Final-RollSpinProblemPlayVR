@@ -1,0 +1,9 @@
+newmtl Wood
+Kd 0.55 0.30 0.13
+newmtl Face
+Kd 1 1 1
+map_Kd SpinnerFace.png
+newmtl Arrow
+Kd 0.055 0.085 0.12
+newmtl Gold
+Kd 0.85 0.55 0.12
