@@ -99,23 +99,23 @@ The project progressed from the original educational game and concept sketches t
 <!-- ![Special tile](Screenshots/04-special-tile.png) -->
 <!-- Add a link to the final demo video here. -->
 
-###Overview of the map
+### Overview of the map
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/f798a86c-747a-4bc3-8698-5781c63f05d0" />
 
-###Start of map
+### Start of map
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/e9db936e-4191-4183-b5cf-60a42255f8c3" />
 
-###Transition screen
+### Transition screen
 <img width="2828" height="1520" alt="image" src="https://github.com/user-attachments/assets/193c588a-3575-4e1b-af5b-02f23b4eed5c" />
 
 
-###Finish of map
+### Finish of map
 <img width="2828" height="1520" alt="image" src="https://github.com/user-attachments/assets/23ee0a55-77c8-4699-a6fc-11e23afae2af" />
 
-###Addition and Subtraction map spots
+### Addition and Subtraction map spots
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/6dca2854-6254-438f-8baf-041b829ad0e5" />
 
-###Conversation map spot
+### Conversation map spot
 <img width="2828" height="1520" alt="image" src="https://github.com/user-attachments/assets/24f7e9f9-a299-4fd9-ac82-bebd5d44b145" />
 
 
