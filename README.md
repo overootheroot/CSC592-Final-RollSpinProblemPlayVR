@@ -165,6 +165,23 @@ The project progressed from the original educational game and concept sketches t
 The original texture files and download receipts are not available in the supplied project records. No unverified creator or license is assigned to these images. Check the original filenames and source archives before redistributing them.
 
 
+## Using a Meta Quest Headset
+- Branch is MetaQuest/use-for-headset-experience -> this runs one the quest, main -> we used the simulator due to not having a headset on hand. 
+### Requirements
+
+- Windows PC with Unity **6000.3.22f1**
+- Meta Quest 2, 3, 3S or Pro, connected by Link cable or Air Link
+- **Meta Horizon Link** app
+
+### Setup
+
+1. In Meta Horizon Link, go to **Settings → General → OpenXR Runtime** and click **Set Meta Horizon Link as active**.
+2. Put on the headset and turn on **Quest Link** from quick settings.
+3. In Unity, open **`Assets/RollSpinMainRollSpinMain.unity`**.
+4. Select **XR Interaction Simulator** in the Hierarchy and untick its checkbox in the Inspector, so it doesn't override the headset.
+5. Press **Play**.
+
+
 ### Audio
 
 | Asset | Source | License / notes |
