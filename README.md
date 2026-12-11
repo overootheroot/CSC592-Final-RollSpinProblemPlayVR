@@ -10,6 +10,22 @@
 
 Island Adventure adapts the educational board game Roll, Spin, Problem, Play, originally proposed by Hannah and Bailey in EDN 303, into an immersive single-player VR experience. The learning objective is to reinforce addition, subtraction, and odd/even classification through interactive play. A colorful island, a giant board, immediate feedback, and a friendly robot tutor encourage exploration and repeated practice.
 
+## Using a Meta Quest Headset
+- Branch is MetaQuest/use-for-headset-experience -> this runs one the quest, main -> we used the simulator due to not having a headset on hand. 
+### Requirements
+
+- Windows PC with Unity **6000.3.22f1**
+- Meta Quest 2, 3, 3S or Pro, connected by Link cable or Air Link
+- **Meta Horizon Link** app
+
+### Setup
+
+1. In Meta Horizon Link, go to **Settings → General → OpenXR Runtime** and click **Set Meta Horizon Link as active**.
+2. Put on the headset and turn on **Quest Link** from quick settings.
+3. In Unity, open **`Assets/RollSpinMainRollSpinMain.unity`**.
+4. Select **XR Interaction Simulator** in the Hierarchy and untick its checkbox in the Inspector, so it doesn't override the headset.
+5. Press **Play**.
+
 ## Educational design and intended audience
 
 The original tabletop game was designed for second-grade learners (approximately ages 7–8). Our adaptation turns the learner into the game piece: rather than moving a token on a small board, the player explores a life-sized island and advances by solving arithmetic problems. The learning goals are addition and subtraction within 12, number recognition, odd/even classification, and confidence through repeated practice. The intended audience describes the educational design, not authorization for children below the headset manufacturer's minimum age to use VR.
